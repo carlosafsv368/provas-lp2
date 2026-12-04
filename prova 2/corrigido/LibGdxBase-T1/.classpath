@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+
+<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="libs/gdx-1.14.2.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-backend-lwjgl3-1.14.2.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-box2d-1.14.2.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-box2d-platform-1.14.2-natives-desktop.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-freetype-1.14.2.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-freetype-platform-1.14.2-natives-desktop.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-jnigen-loader-2.5.2.jar"/>
+	<classpathentry kind="lib" path="libs/gdx-platform-1.14.2-natives-desktop.jar"/>
+	<classpathentry kind="lib" path="libs/jlayer-1.0.1-gdx.jar"/>
+	<classpathentry kind="lib" path="libs/jorbis-0.0.17.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-3.4.1.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-3.4.1-natives-windows.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-glfw-3.4.1.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-glfw-3.4.1-natives-windows.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-jemalloc-3.4.1.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-jemalloc-3.4.1-natives-windows.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-openal-3.4.1.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-openal-3.4.1-natives-windows.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-opengl-3.4.1.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-opengl-3.4.1-natives-windows.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-stb-3.4.1.jar"/>
+	<classpathentry kind="lib" path="libs/lwjgl-stb-3.4.1-natives-windows.jar"/>	
+	<classpathentry kind="output" path="bin"/>
+</classpath>
