@@ -1,0 +1,11 @@
+id;produto;custo;preco;quantidade;tipo
+1;Arroz Branco 5kg;18,50;26,90;40;Alimentos
+2;Suco de Laranja 1L;4,20;7,50;65;Bebidas
+3;Carrinho Controle Remoto;45,00;89,90;15;Brinquedos
+4;Hidratante Corporal;12,00;24,90;30;Cosmeticos
+5;Mouse Gamer USB;55,00;110,00;20;Eletronicos
+6;Bola de Futebol;32,00;64,90;18;Esportes
+7;Detergente Liquido 500ml;1,40;2,80;100;Limpeza
+8;Clean Code;60,00;95,00;12;Livros
+9;Cadeira de Escritorio;280,00;490,00;8;Moveis
+10;Camiseta Basica Preta;22,00;49,90;50;Roupas
