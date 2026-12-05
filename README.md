@@ -14,13 +14,8 @@ Cada avaliação está organizada em duas versões para documentar o raciocínio
 | Prova | Tema / Conteúdos Avaliados | Principais Correções |
 | :--- | :--- | :--- |
 | [Prova 01 — Hierarquia de Mídias](./prova%201) | Herança, classes abstratas, polimorfismo (`instanceof`), leitura e escrita de CSV | Encadeamento condicional (`else if`), validação de registros inválidos e formatação de saída |
+| [Prova 02 — Refatoração POO, Herança e Polimorfismo ("Invasores do Espaço")](./prova%202) | Extração de classes, herança, interface (`idraw`), `SpriteBatch`, liberação de recursos no LibGDX e colisão | Encapsulamento em `Enemy`, método `remover(GameObject)`, `dispose()` via `GameObject`, cooldown (`0.25s`) na bolha |
 
 ## Como Executar
 
-Cada pasta de prova é independente. Para compilar e executar qualquer avaliação, entre no diretório correspondente e rode os pacotes `original` ou `corrigido` a partir dele:
-
-Exemplo da prova 1:
-```bash
-cd "prova 1"
-javac original/*.java corrigido/*.java
-java corrigido.Principal
+Cada pasta de prova é independente. Para compilar e executar qualquer avaliação, entre no diretório correspondente e rode os arquivos a partir dele, seguindo as instruções do README da pasta correspondente.
